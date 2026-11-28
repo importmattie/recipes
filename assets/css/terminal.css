@@ -241,10 +241,43 @@ footer {
   100% { transform: translateY(0);    opacity: 0; }
 }
 
-/* credits */
-.credits {
-  margin-top: 2.5rem; text-align: center;
-  font-size: 14px; color: var(--text);
+/* credits bubble */
+.bubble {
+  position: fixed; top: 1.4rem; right: 1.4rem; z-index: 20;
+  max-width: 250px; padding: .7rem 1rem .75rem;
+  background: var(--panel);
+  border: 1px solid var(--pink); border-radius: 18px;
+  box-shadow: 0 0 16px rgba(224,112,255,.3), 0 0 2px rgba(224,112,255,.6);
+  font-size: 13px; line-height: 1.45; text-align: center;
+  animation: bubble-glitch 7s steps(1, end) infinite;
 }
-.credits strong { font-family: "VT323", monospace; font-size: 1.5rem; font-weight: 400; color: var(--green); }
-.credits span { font-style: italic; color: var(--pink); text-shadow: 0 0 8px rgba(224,112,255,.35); }
+.bubble::after {
+  content: ""; position: absolute; bottom: -8px; left: 26px;
+  width: 14px; height: 14px; background: var(--panel);
+  border-right: 1px solid var(--pink); border-bottom: 1px solid var(--pink);
+  transform: rotate(45deg);
+}
+.bubble strong { display: block; font-family: "VT323", monospace; font-size: 1.35rem; font-weight: 400; }
+.bubble strong a { color: var(--green); border-bottom-color: var(--green-dim); }
+.bubble strong a:hover { background: var(--green); color: var(--bg); }
+.bubble .q { color: var(--pink); font-style: italic; }
+.bubble .afterthought {
+  display: inline-block; margin-left: .25em;
+  font-size: .72em; font-style: italic; text-transform: lowercase;
+  color: var(--green-dim); opacity: .75;
+  transform: translateY(3px) rotate(-4deg);
+}
+@keyframes bubble-glitch {
+  0%, 89%, 100% { transform: none; clip-path: none; text-shadow: none; filter: none; }
+  90% { transform: translateX(-4px); clip-path: inset(15% 0 45% 0); text-shadow: 2px 0 var(--pink), -2px 0 var(--green); }
+  91% { transform: translateX(4px) skewX(-8deg); clip-path: inset(55% 0 8% 0); }
+  92% { transform: translate(-2px, 1px); clip-path: inset(0 0 70% 0); filter: hue-rotate(70deg); }
+  93% { transform: none; clip-path: none; filter: none; text-shadow: -1px 0 var(--pink), 1px 0 var(--green); }
+  95% { transform: translateX(3px); clip-path: inset(35% 0 35% 0); }
+  96% { transform: none; clip-path: none; text-shadow: none; }
+}
+@media (max-width: 1260px) {
+  .bubble { position: relative; top: 0; right: 0; margin: 0 auto 1.2rem; width: fit-content; }
+  .bubble::after { left: 50%; margin-left: -7px; }
+}
+@media (prefers-reduced-motion: reduce) { .bubble { animation: none; } }

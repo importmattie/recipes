@@ -27,7 +27,7 @@ _None yet_
 
 ## Credits
 
-**[Mattie](https://github.com/importmattie) & [Claude](https://docs.anthropic.com/en/docs/claude-code/overview)**: "It's incredible what we can cook."
+**[Mattie](https://github.com/importmattie) & [Claude](https://docs.anthropic.com/en/docs/claude-code/overview)**: "It's incredible what we can do... <sub><i>at home</i></sub>"
 
 ## License
 
