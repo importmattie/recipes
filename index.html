@@ -3,7 +3,7 @@ title: Recipes
 ---
 <h1>Recipes</h1>
 
-<p align="center"><img src="{{ '/assets/owl-chef.svg' | relative_url }}" alt="Owl chef mascot, ready to cook" width="200"></p>
+<p align="center"><img src="{{ '/assets/owl-chef.svg' | relative_url }}" alt="Owl chef mascot, smirking and holding up a pepperoncini" width="200"></p>
 
 <p>My personal recipe collection. Mostly my own riffs on things I've cooked, read or eaten over the years.</p>
 
@@ -83,7 +83,7 @@ title: Recipes
     void pane.offsetWidth; // restart the animation
     pane.classList.add('glitch');
     clearTimeout(pane._t);
-    pane._t = setTimeout(() => pane.classList.remove('glitch'), 1200);
+    pane._t = setTimeout(() => pane.classList.remove('glitch'), 850);
 
     const label = btn.firstChild; // text node before the count badge
     const orig = btn.dataset.label ??= label.textContent;
@@ -96,7 +96,7 @@ title: Recipes
         i < settled || c === ' ' ? c : junk[Math.floor(Math.random() * junk.length)]
       ).join('');
       if (settled >= orig.length) { clearInterval(btn._s); label.textContent = orig; }
-    }, 35);
+    }, 25);
   }
 
   q.addEventListener('input', apply);

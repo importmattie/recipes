@@ -210,14 +210,14 @@ footer {
 
 /* tab switch glitch */
 .tab-pane { position: relative; }
-.tab-pane.glitch { animation: glitch 1.1s steps(1, end) both; }
+.tab-pane.glitch { animation: glitch .77s steps(1, end) both; }
 .tab-pane.glitch::after {
   content: ""; position: absolute; inset: 0; pointer-events: none;
   background:
     linear-gradient(transparent 0 18%, rgba(224,112,255,.35) 18% 21%, transparent 21% 54%,
                     rgba(77,255,136,.3) 54% 56%, transparent 56% 80%, rgba(224,112,255,.25) 80% 83%, transparent 83%);
   mix-blend-mode: screen;
-  animation: glitch-bars 1.1s steps(6, end) both;
+  animation: glitch-bars .77s steps(6, end) both;
 }
 @keyframes glitch {
   0%   { clip-path: inset(8% 0 62% 0);  transform: translateX(-7px);            text-shadow: 3px 0 var(--pink), -3px 0 var(--green); }
