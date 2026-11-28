@@ -316,3 +316,9 @@ footer {
 @media (max-width: 600px) {
   .exhibit .stamp { position: static; margin-bottom: .6rem; }
 }
+
+.exhibit .emoji {
+  display: inline-block; width: 1.1em; height: 1.1em; margin-right: .3em;
+  font-size: 1em; line-height: 1; vertical-align: -.15em;
+  filter: drop-shadow(0 0 6px rgba(236,140,255,.25));
+}
