@@ -2,12 +2,14 @@
 
 My personal recipe collection. Mostly my own riffs on things I've cooked, read or eaten over the years.
 
+> **Fair warning:** I'm a fairly lazy cook, so these recipes lean toward minimal effort: few dishes, short ingredient lists, forgiving steps. I also cook mostly gluten-free, so most recipes are GF or easy to make GF. Always check labels on things like tamari, mustard and oats.
+
 Each recipe is a Markdown file with YAML frontmatter (servings, times, tags, dietary info). New recipes start from [`_template.md`](_template.md).
 
 ## Index
 
 ### Mains
-_None yet_
+- [Maple-Mustard Tofu Sheet Pan Bake](mains/maple-mustard-tofu-sheet-pan-bake.md): tofu and veggies roasted in a maple-mustard glaze. One pan, GF, vegan.
 
 ### Sides
 _None yet_

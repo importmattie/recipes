@@ -1,6 +1,7 @@
 # Recipes
 
 > A personal recipe collection. Each recipe is a Markdown file with YAML frontmatter.
+> The author favors low-effort cooking and mostly gluten-free dishes; when suggesting changes or new recipes, keep them simple and gluten-free.
 
 - Recipes are grouped by folder: mains/, sides/, desserts/, breakfast/
 - README.md has an index of every recipe with a short description
