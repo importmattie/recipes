@@ -1,0 +1,8 @@
+# Recipes
+
+> A personal recipe collection. Each recipe is a Markdown file with YAML frontmatter.
+
+- Recipes are grouped by folder: mains/, sides/, desserts/, breakfast/
+- README.md has an index of every recipe with a short description
+- Frontmatter fields: title, servings, prep_time, cook_time, tags, dietary, inspired_by
+- Quantities use explicit units (g, ml, tbsp, tsp, cups)
