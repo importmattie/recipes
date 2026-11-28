@@ -1,5 +1,7 @@
 # Recipes
 
+<p align="center"><img src="assets/owl-chef.svg" alt="Owl chef mascot" width="180"></p>
+
 My personal recipe collection. Mostly my own riffs on things I've cooked, read or eaten over the years.
 
 > **Fair warning:** I'm a fairly lazy cook, so these recipes lean toward minimal effort: few dishes, short ingredient lists, forgiving steps. I also cook mostly gluten-free, so most recipes are GF or easy to make GF. Always check labels on things like tamari, mustard and oats.
