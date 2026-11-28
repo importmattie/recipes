@@ -59,6 +59,7 @@ title: Recipes
       tab = b.dataset.tab;
       tabs.forEach(x => x.setAttribute('aria-selected', x === b));
       apply();
+      glitch(b);
     });
   });
 
@@ -73,6 +74,31 @@ title: Recipes
     empty.hidden = shown > 0;
     count.textContent = `${shown} recipe${shown === 1 ? '' : 's'}`;
   }
+  const pane = document.querySelector('.tab-pane');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const junk = '!<>-_/\\[]{}=+*^?#%&@$01';
+  function glitch(btn) {
+    if (calm.matches) return;
+    pane.classList.remove('glitch');
+    void pane.offsetWidth; // restart the animation
+    pane.classList.add('glitch');
+    clearTimeout(pane._t);
+    pane._t = setTimeout(() => pane.classList.remove('glitch'), 1200);
+
+    const label = btn.firstChild; // text node before the count badge
+    const orig = btn.dataset.label ??= label.textContent;
+    let frame = 0;
+    clearInterval(btn._s);
+    btn._s = setInterval(() => {
+      frame++;
+      const settled = Math.floor(frame / 2);
+      label.textContent = [...orig].map((c, i) =>
+        i < settled || c === ' ' ? c : junk[Math.floor(Math.random() * junk.length)]
+      ).join('');
+      if (settled >= orig.length) { clearInterval(btn._s); label.textContent = orig; }
+    }, 35);
+  }
+
   q.addEventListener('input', apply);
   apply();
 })();
