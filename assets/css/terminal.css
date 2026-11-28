@@ -1,0 +1,157 @@
+:root {
+  --bg: #07090a;
+  --panel: #0c1210;
+  --green: #4dff88;
+  --green-dim: #2a9d55;
+  --green-faint: #143322;
+  --pink: #ff6ec7;
+  --pink-dim: #b3478a;
+  --text: #b8f5cc;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--bg); }
+
+body {
+  margin: 0;
+  padding: 2rem 1rem 4rem;
+  min-height: 100vh;
+  color: var(--text);
+  font: 15px/1.65 "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  background:
+    radial-gradient(ellipse at top, #0f2418 0%, transparent 60%),
+    radial-gradient(ellipse at bottom right, #24101d 0%, transparent 55%),
+    var(--bg);
+}
+
+/* scanlines + vignette */
+.crt {
+  position: fixed; inset: 0; pointer-events: none; z-index: 10;
+  background:
+    repeating-linear-gradient(to bottom, rgba(0,0,0,.18) 0 1px, transparent 1px 3px),
+    radial-gradient(ellipse at center, transparent 60%, rgba(0,0,0,.55) 100%);
+}
+
+.window {
+  max-width: 780px;
+  margin: 0 auto;
+  border: 1px solid var(--green-dim);
+  border-radius: 10px;
+  background: var(--panel);
+  box-shadow: 0 0 0 1px #000, 0 0 30px rgba(77,255,136,.12), 0 0 60px rgba(255,110,199,.08);
+  overflow: hidden;
+}
+
+.titlebar {
+  display: flex; align-items: center; gap: .45rem;
+  padding: .55rem .9rem;
+  background: #0a1a12;
+  border-bottom: 1px solid var(--green-faint);
+}
+.dot { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
+.dot.pink { background: var(--pink); }
+.dot.green { background: var(--green); }
+.dot.dim { background: var(--green-faint); }
+.titlebar-text { margin-left: .6rem; color: var(--green-dim); font-size: 13px; }
+
+.screen { padding: 1.5rem 2rem 2rem; }
+
+.prompt { margin: 0 0 1.5rem; color: var(--green); font-size: 14px; }
+.prompt a { color: var(--green); text-decoration: none; background: none; }
+.prompt .path { color: var(--pink); }
+.prompt .cmd { color: var(--text); }
+.cursor { color: var(--green); animation: blink 1.1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+
+h1, h2, h3 {
+  font-family: "VT323", monospace;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: .02em;
+}
+h1 {
+  font-size: 3rem; margin: .2rem 0 1rem;
+  color: var(--pink);
+  text-shadow: 0 0 8px rgba(255,110,199,.55), 0 0 22px rgba(255,110,199,.25);
+}
+h1::before { content: "> "; color: var(--green); text-shadow: 0 0 8px rgba(77,255,136,.6); }
+h2 {
+  font-size: 2rem; margin: 2.2rem 0 .8rem;
+  color: var(--green);
+  text-shadow: 0 0 8px rgba(77,255,136,.45);
+  border-bottom: 1px dashed var(--green-faint);
+  padding-bottom: .3rem;
+}
+h2::before { content: "## "; color: var(--green-dim); }
+h3 { font-size: 1.6rem; margin: 1.6rem 0 .5rem; color: var(--pink); }
+h3::before { content: "### "; color: var(--pink-dim); }
+
+a {
+  color: var(--pink);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--pink-dim);
+}
+a:hover { background: var(--pink); color: var(--bg); border-bottom-color: transparent; }
+
+strong, b { color: var(--pink); font-weight: 600; }
+em { color: var(--green); }
+
+ul { list-style: none; padding-left: 1.2rem; }
+ul li { position: relative; margin: .25rem 0; }
+ul li::before { content: "▸"; position: absolute; left: -1.2rem; color: var(--green); }
+ol { padding-left: 1.6rem; }
+ol li { margin: .45rem 0; }
+ol li::marker { color: var(--pink); font-weight: 600; }
+
+blockquote {
+  margin: 1.2rem 0;
+  padding: .7rem 1rem;
+  border: 1px dashed var(--pink-dim);
+  border-left: 3px solid var(--pink);
+  background: rgba(255,110,199,.05);
+  color: var(--text);
+}
+blockquote p { margin: 0; }
+
+code {
+  font-family: inherit;
+  color: var(--green);
+  background: var(--green-faint);
+  padding: .05rem .35rem;
+  border-radius: 3px;
+}
+
+img { max-width: 100%; filter: drop-shadow(0 0 12px rgba(255,110,199,.25)); }
+
+.meta {
+  display: flex; flex-wrap: wrap; gap: .5rem;
+  margin: -0.5rem 0 1rem;
+  font-size: 13px;
+}
+.meta span {
+  border: 1px solid var(--green-faint);
+  padding: .15rem .55rem;
+  border-radius: 3px;
+  color: var(--green-dim);
+}
+.meta b { color: var(--green); }
+.meta .diet { border-color: var(--pink-dim); color: var(--pink); }
+
+.tags { margin-top: 2rem; font-size: 13px; color: var(--green-dim); }
+.tags span { margin-right: .4rem; }
+
+footer {
+  margin-top: 2.5rem; padding-top: 1rem;
+  border-top: 1px dashed var(--green-faint);
+  font-size: 13px; color: var(--green-dim);
+}
+
+::selection { background: var(--pink); color: var(--bg); }
+
+@media (max-width: 600px) {
+  body { padding: .6rem .4rem 2rem; }
+  .screen { padding: 1rem 1.1rem 1.5rem; }
+  h1 { font-size: 2.4rem; }
+}
+@media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
