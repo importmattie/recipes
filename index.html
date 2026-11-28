@@ -9,7 +9,7 @@ title: Recipes
 
 <blockquote><p><strong>Fair warning:</strong> I'm a fairly lazy cook, so these recipes lean toward minimal effort: few dishes, short ingredient lists, forgiving steps. I also cook mostly gluten-free, so most recipes are GF or easy to make GF. Always check labels on things like tamari, mustard and oats.</p></blockquote>
 
-<p>Recipes marked 🧑🏼‍🦳🍳 are my own inventions rather than riffs on something I read.</p>
+<p>Recipes marked 🧑🏼‍💻 are my own inventions rather than riffs on something I read.</p>
 
 <h2>Index</h2>
 
@@ -19,7 +19,7 @@ title: Recipes
   <button role="tab" data-tab="sides" aria-selected="false">sides</button>
   <button role="tab" data-tab="desserts" aria-selected="false">desserts</button>
   <button role="tab" data-tab="breakfast" aria-selected="false">breakfast</button>
-  <button role="tab" data-tab="original" aria-selected="false">🧑🏼‍🦳🍳 originals</button>
+  <button role="tab" data-tab="original" aria-selected="false">🧑🏼‍💻 originals</button>
 </div>
 
 <div class="tab-pane">
@@ -32,7 +32,7 @@ title: Recipes
 <ul id="recipes" class="recipe-list">
 {% for p in recipes %}{% assign cat = p.dir | remove: "/" %}{% assign ing = p.content | split: "Ingredients" | last | split: "Steps" | first | strip_html | strip_newlines | downcase %}{% assign orig = false %}{% if p.tags contains "mattie-original" %}{% assign orig = true %}{% endif %}
   <li data-cat="{{ cat }}" data-original="{{ orig }}" data-ing="{{ ing | escape }}">
-    <a href="{{ p.url | relative_url }}">{% if orig %}🧑🏼‍🦳🍳 {% endif %}{{ p.title }}</a>
+    <a href="{{ p.url | relative_url }}">{% if orig %}🧑🏼‍💻 {% endif %}{{ p.title }}</a>
     <span class="cat">[{{ cat }}]</span>
     <span class="desc">{{ p.description }}</span>
   </li>
