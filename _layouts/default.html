@@ -15,7 +15,7 @@
   <div class="crt"></div>
   <aside class="bubble" aria-label="Credits">
     <strong><a href="https://github.com/importmattie">Mattie</a> &amp; <a href="https://docs.anthropic.com/en/docs/claude-code/overview">Claude</a></strong>
-    <span class="q">"It's incredible what we can do…<span class="afterthought">at home</span>"</span>
+    <span class="q">"It's incredible what we can do<span class="stamp">…at home</span>"</span>
   </aside>
   <main class="window">
     <div class="titlebar">
@@ -25,7 +25,7 @@
     <div class="screen">
       <p class="prompt">
         <a href="{{ '/' | relative_url }}">mattie@kitchen</a>:<span class="path">~/recipes{% if page.url != '/' %}{{ page.dir | remove_first: '/recipes' }}{% endif %}</span>$
-        <span class="cmd">{% if page.servings %}cat {{ page.name }}{% else %}./whats-for-dinner --hungry{% endif %}</span><span class="cursor">█</span>
+        <span class="cmd">{% if page.prompt %}{{ page.prompt }}{% elsif page.servings %}cat {{ page.name }}{% else %}./whats-for-dinner --hungry{% endif %}</span><span class="cursor">█</span>
       </p>
 
       {% if page.servings %}
@@ -47,6 +47,7 @@
 
       <footer>
         {% if page.url != '/' %}<a href="{{ '/' | relative_url }}">cd ..</a> · {% endif %}
+        <a href="{{ '/shame.html' | relative_url }}">hall of shame</a> ·
         <a href="https://github.com/importmattie/recipes">view source</a> ·
         <a href="{{ '/llms.txt' | relative_url }}">llms.txt</a>
       </footer>

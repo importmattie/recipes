@@ -10,6 +10,8 @@ Each recipe is a Markdown file with YAML frontmatter (servings, times, tags, die
 
 Recipes tagged `mattie-original` (🧑🏼‍💻) are Mattie's own inventions rather than riffs on something they read.
 
+Some vegetables are not welcome here: see the [vegetable hall of shame](https://importmattie.github.io/recipes/shame.html).
+
 ## Index
 
 ### Mains

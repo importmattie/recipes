@@ -6,5 +6,6 @@
 - Recipes are grouped by folder: mains/, sides/, desserts/, breakfast/
 - README.md has an index of every recipe with a short description
 - The tag `mattie-original` marks recipes Mattie invented; others are adapted from outside sources
+- Vegetable hall of shame (shame.html): never use jicama; use eggplant only when very well cooked (roasted, charred or braised until silky); baba ghanoush is always welcome
 - Frontmatter fields: title, servings, prep_time, cook_time, tags, dietary, inspired_by
 - Quantities use explicit units (g, ml, tbsp, tsp, cups)
