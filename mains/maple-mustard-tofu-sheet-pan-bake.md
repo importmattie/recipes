@@ -22,7 +22,7 @@ A one-pan dinner: tofu and veggies roasted in a sweet, tangy maple-mustard glaze
 **Glaze**
 
 - 2 tbsp pure maple syrup
-- 2 tbsp mustard (50/50 whole-grain and Dijon)
+- 2 tbsp whole-grain mustard
 - 1.5 tbsp olive or avocado oil
 - 1 tsp tamari
 - 1 clove garlic, minced (or 1/2 tsp garlic powder)
