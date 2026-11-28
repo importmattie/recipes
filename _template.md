@@ -4,7 +4,7 @@ description: One line for the index
 servings: 4
 prep_time: 15m
 cook_time: 30m
-tags: []          # add mattie-original for my own inventions
+tags: []          # add mattie-original for Mattie's own inventions
 dietary: []
 inspired_by: []   # optional: URLs or names of sources this riffs on
 ---

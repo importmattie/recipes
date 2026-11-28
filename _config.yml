@@ -1,5 +1,5 @@
 title: Recipes
-description: Lazy, mostly gluten-free cooking by Mattie Niznik
+description: Mattie Niznik's lazy, mostly gluten-free cooking, written up by Claude
 plugins:
   - jekyll-relative-links
 relative_links:

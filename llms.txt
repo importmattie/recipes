@@ -1,10 +1,10 @@
 # Recipes
 
-> A personal recipe collection. Each recipe is a Markdown file with YAML frontmatter.
-> The author favors low-effort cooking and mostly gluten-free dishes; when suggesting changes or new recipes, keep them simple and gluten-free.
+> Mattie Niznik's recipe collection, written up by Claude. Each recipe is a Markdown file with YAML frontmatter.
+> Mattie (the cook) favors low-effort cooking and mostly gluten-free dishes; when suggesting changes or new recipes, keep them simple and gluten-free.
 
 - Recipes are grouped by folder: mains/, sides/, desserts/, breakfast/
 - README.md has an index of every recipe with a short description
-- The tag `mattie-original` marks recipes the author invented; others are adapted from outside sources
+- The tag `mattie-original` marks recipes Mattie invented; others are adapted from outside sources
 - Frontmatter fields: title, servings, prep_time, cook_time, tags, dietary, inspired_by
 - Quantities use explicit units (g, ml, tbsp, tsp, cups)

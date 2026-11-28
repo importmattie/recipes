@@ -240,3 +240,11 @@ footer {
   80%  { transform: translateY(40%);  opacity: .3; }
   100% { transform: translateY(0);    opacity: 0; }
 }
+
+/* credits */
+.credits {
+  margin-top: 2.5rem; text-align: center;
+  font-size: 14px; color: var(--text);
+}
+.credits strong { font-family: "VT323", monospace; font-size: 1.5rem; font-weight: 400; color: var(--green); }
+.credits span { font-style: italic; color: var(--pink); text-shadow: 0 0 8px rgba(224,112,255,.35); }
