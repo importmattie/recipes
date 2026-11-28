@@ -1,0 +1,10 @@
+title: Recipes
+description: Lazy, mostly gluten-free cooking by Mattie Niznik
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+include:
+  - llms.txt
