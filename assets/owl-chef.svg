@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 240" width="220" height="240" role="img" aria-labelledby="t">
   <title id="t">Owl chef mascot, smirking and holding up a pepperoncini</title>
   <!-- dramatic cape -->
-  <path d="M62 104 L18 226 Q110 246 202 226 L158 104 Z" fill="#6A35B0"/>
+  <path d="M62 104 L18 226 Q110 246 202 226 L158 104 Z" fill="#7D48CC"/>
   <path d="M74 112 L40 222 Q110 236 180 222 L146 112 Z" fill="#9D5CFF" opacity=".35"/>
   <!-- high collar -->
-  <path d="M74 126 L30 56 L92 100 Z" fill="#6A35B0"/>
-  <path d="M146 126 L190 56 L128 100 Z" fill="#6A35B0"/>
-  <path d="M76 118 L42 68 L90 102 Z" fill="#E070FF"/>
-  <path d="M144 118 L178 68 L130 102 Z" fill="#E070FF"/>
+  <path d="M74 126 L30 56 L92 100 Z" fill="#7D48CC"/>
+  <path d="M146 126 L190 56 L128 100 Z" fill="#7D48CC"/>
+  <path d="M76 118 L42 68 L90 102 Z" fill="#EC8CFF"/>
+  <path d="M144 118 L178 68 L130 102 Z" fill="#EC8CFF"/>
   <!-- body -->
   <ellipse cx="110" cy="152" rx="62" ry="70" fill="#8B5E3C"/>
   <!-- feet -->
@@ -71,5 +71,5 @@
   <!-- sparkles -->
   <path d="M22 100 Q24 94 30 92 Q24 90 22 84 Q20 90 14 92 Q20 94 22 100 Z" fill="#FFFFFF"/>
   <path d="M204 150 Q205.5 145.5 210 144 Q205.5 142.5 204 138 Q202.5 142.5 198 144 Q202.5 145.5 204 150 Z" fill="#FF9EC4"/>
-  <path d="M206 40 Q207 37 210 36 Q207 35 206 32 Q205 35 202 36 Q205 37 206 40 Z" fill="#E070FF"/>
+  <path d="M206 40 Q207 37 210 36 Q207 35 206 32 Q205 35 202 36 Q205 37 206 40 Z" fill="#EC8CFF"/>
 </svg>
