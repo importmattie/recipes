@@ -1,5 +1,6 @@
 ---
 title: BBQ Tofu & Kale Skillet with Pepperoncini
+description: Frozen kale, carrot and tofu in a BBQ-soy glaze with tangy pepperoncini.
 servings: 2
 prep_time: 5m
 cook_time: 12m
@@ -10,7 +11,7 @@ inspired_by: []
 
 # BBQ Tofu & Kale Skillet with Pepperoncini
 
-> 🧑‍🍳 **A Mattie Niznik Original**
+> 🧑🏼‍🦳🍳 **A Mattie Niznik Original**
 
 Kale, shredded carrot and tofu in a smoky-sweet BBQ and soy glaze, made lazy with frozen kale and no tofu crisping. Pepperoncini and a splash of their brine cut through the sweetness. It started as an improvised fridge cleanout and turned out great.
 

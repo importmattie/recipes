@@ -21,7 +21,7 @@
     <div class="screen">
       <p class="prompt">
         <a href="{{ '/' | relative_url }}">mattie@kitchen</a>:<span class="path">~/recipes{% if page.url != '/' %}{{ page.dir | remove_first: '/recipes' }}{% endif %}</span>$
-        <span class="cmd">{% if page.servings %}cat {{ page.name }}{% else %}ls --recipes{% endif %}</span><span class="cursor">█</span>
+        <span class="cmd">{% if page.servings %}cat {{ page.name }}{% else %}./whats-for-dinner --hungry{% endif %}</span><span class="cursor">█</span>
       </p>
 
       {% if page.servings %}

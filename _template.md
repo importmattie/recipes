@@ -1,5 +1,6 @@
 ---
 title: Recipe Name
+description: One line for the index
 servings: 4
 prep_time: 15m
 cook_time: 30m

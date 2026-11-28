@@ -1,0 +1,77 @@
+---
+title: Recipes
+---
+<h1>Recipes</h1>
+
+<p align="center"><img src="{{ '/assets/owl-chef.svg' | relative_url }}" alt="Owl chef mascot, ready for battle" width="200"></p>
+
+<p>My personal recipe collection. Mostly my own riffs on things I've cooked, read or eaten over the years.</p>
+
+<blockquote><p><strong>Fair warning:</strong> I'm a fairly lazy cook, so these recipes lean toward minimal effort: few dishes, short ingredient lists, forgiving steps. I also cook mostly gluten-free, so most recipes are GF or easy to make GF. Always check labels on things like tamari, mustard and oats.</p></blockquote>
+
+<p>Recipes marked 🧑🏼‍🦳🍳 are my own inventions rather than riffs on something I read.</p>
+
+<h2>Index</h2>
+
+<div class="tabs" role="tablist" aria-label="Recipe categories">
+  <button role="tab" data-tab="all" aria-selected="true">all</button>
+  <button role="tab" data-tab="mains" aria-selected="false">mains</button>
+  <button role="tab" data-tab="sides" aria-selected="false">sides</button>
+  <button role="tab" data-tab="desserts" aria-selected="false">desserts</button>
+  <button role="tab" data-tab="breakfast" aria-selected="false">breakfast</button>
+  <button role="tab" data-tab="original" aria-selected="false">🧑🏼‍🦳🍳 originals</button>
+</div>
+
+<label class="search">
+  <span>grep&nbsp;-i</span>
+  <input id="q" type="search" placeholder="ingredients, e.g. tofu kale" autocomplete="off" aria-label="Filter by ingredient">
+</label>
+
+{% assign recipes = site.pages | where_exp: "p", "p.servings" | sort: "title" %}
+<ul id="recipes" class="recipe-list">
+{% for p in recipes %}{% assign cat = p.dir | remove: "/" %}{% assign ing = p.content | split: "Ingredients" | last | split: "Steps" | first | strip_html | strip_newlines | downcase %}{% assign orig = false %}{% if p.tags contains "mattie-original" %}{% assign orig = true %}{% endif %}
+  <li data-cat="{{ cat }}" data-original="{{ orig }}" data-ing="{{ ing | escape }}">
+    <a href="{{ p.url | relative_url }}">{% if orig %}🧑🏼‍🦳🍳 {% endif %}{{ p.title }}</a>
+    <span class="cat">[{{ cat }}]</span>
+    <span class="desc">{{ p.description }}</span>
+  </li>
+{% endfor %}
+</ul>
+<p id="empty" class="empty" hidden>&gt; 0 results. time to improvise.</p>
+<p id="count" class="count"></p>
+
+<script>
+(() => {
+  const tabs = [...document.querySelectorAll('.tabs [role=tab]')];
+  const items = [...document.querySelectorAll('#recipes li')];
+  const q = document.getElementById('q');
+  const empty = document.getElementById('empty');
+  const count = document.getElementById('count');
+  let tab = 'all';
+
+  const inTab = (li, t) => t === 'all' || (t === 'original' ? li.dataset.original === 'true' : li.dataset.cat === t);
+  tabs.forEach(b => {
+    const n = items.filter(li => inTab(li, b.dataset.tab)).length;
+    b.insertAdjacentHTML('beforeend', ` <span class="n">${n}</span>`);
+    b.addEventListener('click', () => {
+      tab = b.dataset.tab;
+      tabs.forEach(x => x.setAttribute('aria-selected', x === b));
+      apply();
+    });
+  });
+
+  function apply() {
+    const terms = q.value.toLowerCase().split(/[\s,]+/).filter(Boolean);
+    let shown = 0;
+    items.forEach(li => {
+      const ok = inTab(li, tab) && terms.every(t => li.dataset.ing.includes(t));
+      li.hidden = !ok;
+      if (ok) shown++;
+    });
+    empty.hidden = shown > 0;
+    count.textContent = `${shown} recipe${shown === 1 ? '' : 's'}`;
+  }
+  q.addEventListener('input', apply);
+  apply();
+})();
+</script>

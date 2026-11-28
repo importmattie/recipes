@@ -1,5 +1,6 @@
 ---
 title: Maple-Mustard Tofu Sheet Pan Bake
+description: Tofu and veggies roasted in a maple-mustard glaze. One pan, GF, vegan.
 servings: 2-3
 prep_time: 10m
 cook_time: 30m
