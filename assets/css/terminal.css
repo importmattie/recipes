@@ -344,3 +344,13 @@ footer {
 .interview .a { color: var(--pink); font-style: italic; text-shadow: 0 0 8px rgba(236,140,255,.3); }
 .interview .a q { quotes: "\201C" "\201D"; }
 .interview .a em { font-style: normal; text-decoration: underline wavy; text-underline-offset: 3px; }
+
+/* sealed records */
+.sealed { font-size: 14px; }
+.redacted {
+  background: var(--text); color: transparent;
+  border-radius: 2px; padding: 0 .2em;
+  cursor: help; transition: background .25s, color .25s;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.redacted:hover, .redacted:focus { background: transparent; color: var(--pink); outline: none; }
