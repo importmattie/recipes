@@ -6,10 +6,13 @@ My personal recipe collection. Mostly my own riffs on things I've cooked, read o
 
 Each recipe is a Markdown file with YAML frontmatter (servings, times, tags, dietary info). New recipes start from [`_template.md`](_template.md).
 
+Recipes tagged `mattie-original` (🧑‍🍳) are my own inventions rather than riffs on something I read.
+
 ## Index
 
 ### Mains
 - [Maple-Mustard Tofu Sheet Pan Bake](mains/maple-mustard-tofu-sheet-pan-bake.md): tofu and veggies roasted in a maple-mustard glaze. One pan, GF, vegan.
+- 🧑‍🍳 [BBQ Tofu & Kale Skillet with Pepperoncini](mains/bbq-tofu-kale-skillet-with-pepperoncini.md): crispy tofu, kale and carrot in a BBQ-soy glaze with tangy pepperoncini. **A Mattie Niznik Original.**
 
 ### Sides
 _None yet_
