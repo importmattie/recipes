@@ -322,3 +322,25 @@ footer {
   font-size: 1em; line-height: 1; vertical-align: -.15em;
   filter: drop-shadow(0 0 6px rgba(236,140,255,.25));
 }
+
+/* the interview */
+.interview {
+  margin: 1rem 0 .2rem;
+  padding: .8rem 1rem .5rem;
+  border: 1px solid var(--green-faint); border-radius: 6px;
+  background: rgba(77,255,136,.03);
+}
+.interview .label {
+  display: block; margin-bottom: .4rem;
+  font: 400 1.25rem/1 "VT323", monospace;
+  letter-spacing: .08em; text-transform: uppercase;
+  color: var(--green-dim);
+}
+.interview .label::before { content: "── "; }
+.interview .label::after { content: " ──"; }
+.interview p { margin: .3rem 0; }
+.interview .who { color: var(--green); margin-right: .3em; }
+.interview .q { color: var(--text); opacity: .85; font-size: 14px; }
+.interview .a { color: var(--pink); font-style: italic; text-shadow: 0 0 8px rgba(236,140,255,.3); }
+.interview .a q { quotes: "\201C" "\201D"; }
+.interview .a em { font-style: normal; text-decoration: underline wavy; text-underline-offset: 3px; }
